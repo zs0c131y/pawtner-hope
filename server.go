@@ -848,7 +848,7 @@ const welcomeEmailTpl = `<!DOCTYPE html>
         </td></tr>
         <!-- Footer -->
         <tr><td style="background:#f5f0eb;padding:24px 48px;text-align:center;">
-          <p style="margin:0;color:#aaa;font-size:12px;">© 2024 Pawtner Hope Foundation. If you didn't create this account, please ignore this email.</p>
+          <p style="margin:0;color:#aaa;font-size:12px;">© 2027 Pawtner Hope Foundation. If you didn't create this account, please ignore this email.</p>
         </td></tr>
       </table>
     </td></tr>
@@ -894,7 +894,7 @@ const receiptEmailTpl = `<!DOCTYPE html>
         </td></tr>
         <!-- Footer -->
         <tr><td style="background:#f5f0eb;padding:24px 48px;text-align:center;">
-          <p style="margin:0 0 6px;color:#aaa;font-size:12px;">© 2024 Pawtner Hope Foundation</p>
+          <p style="margin:0 0 6px;color:#aaa;font-size:12px;">© 2027 Pawtner Hope Foundation</p>
           <p style="margin:0;color:#bbb;font-size:12px;">Questions? Email us at pawtnerhopefoundation@gmail.com</p>
         </td></tr>
       </table>
@@ -1281,7 +1281,7 @@ const otpEmailTpl = `<!DOCTYPE html>
           <p style="margin:0;color:#aaa;font-size:12px;">If you didn't request this, you can safely ignore this email.</p>
         </td></tr>
         <tr><td style="background:#f5f0eb;padding:20px 48px;text-align:center;">
-          <p style="margin:0;color:#aaa;font-size:12px;">© 2024 Pawtner Hope Foundation</p>
+          <p style="margin:0;color:#aaa;font-size:12px;">© 2027 Pawtner Hope Foundation</p>
         </td></tr>
       </table>
     </td></tr>
